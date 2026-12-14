@@ -1,5 +1,12 @@
 ## Unreleased
-[full changelog](http://github.com/sue445/gcp-secretmanagerenv/compare/v0.2.14...master)
+[full changelog](http://github.com/sue445/gcp-secretmanagerenv/compare/v0.2.15...master)
+
+## [v0.2.15](https://github.com/sue445/gcp-secretmanagerenv/releases/tag/v0.2.15)
+[full changelog](http://github.com/sue445/gcp-secretmanagerenv/compare/v0.2.14...v0.2.15)
+
+* [CVE-2026-97044] Upgrade to golang.org/x/net v0.65.0
+  * https://github.com/sue445/gcp-secretmanagerenv/pull/243
+* Upgrade dependencies
 
 ## [v0.2.14](https://github.com/sue445/gcp-secretmanagerenv/releases/tag/v0.2.14)
 [full changelog](http://github.com/sue445/gcp-secretmanagerenv/compare/v0.2.13...v0.2.14)
