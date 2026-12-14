@@ -34,3 +34,7 @@ updates:
     cooldown:
       default-days: 7
   ###########################################################
+
+    allow:
+      - dependency-type: direct
+      - dependency-name: "golang.org/x/net"
